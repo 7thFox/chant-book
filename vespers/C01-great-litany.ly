@@ -12,13 +12,13 @@
         "Vespers"
       }
       \right-column {
-        \fontsize #8 \bold "B1"
+        \fontsize #8 \bold "C1"
         "Znamenny Chant"
       }
     }
     \if \should-print-page-number \fill-line {
       \null
-      \line { B1 - \fromproperty #'page:page-number-string }
+      \line { C1 - \fromproperty #'page:page-number-string }
     }
   }
 
@@ -27,6 +27,12 @@
       \line { 1 - \fromproperty #'page:page-number-string }
       \null
     }
+  }
+}
+\layout {
+  \context {
+    \Lyrics
+    \override LyricText.font-size = #1
   }
 }
 
@@ -46,12 +52,12 @@
         \melody
 
         \startGroup
-        c2 d1
+        s2 c2 d1
         \stopGroup
         \bar "||"
-        d1 d4 d1 c1 \bar "||"
+        s2 d1 d4 d1 c1 \bar "||"
         \break
-        c2 (d1) d4 d1 c1 \bar "||"
+        s2 c2 (d1) d4 d1 c1 \bar "||"
         \break
         \override Score.TextMark.extra-offset = #'(0 . 0.5)
         \textMark \markup
@@ -60,15 +66,19 @@
           \fontsize #-2
           "Help us, save us..."
         }
-        c2 (d e1) d4 (c) d2 (e1) d1 \bar "||"
+        s2 c2 (d e1) s2 d4 (c) s2 d2 (e1) d1 \bar "||"
+
+
         \break
-        c2 d1 c4 (d2 c)
+        s2 c2 d1 c4 (d2 c) s2
         \stemUp
         b4 (c d1) \bar "||"
+
+
         \break
         \stemUp
         \slurDown
-        a2 c1 (b4 c d1 c) \bar "|."
+        s2 a2 s2 c1 (b4 c d1 c) \bar "|."
 
       }
       \new Voice = "ison" \relative c'
@@ -76,26 +86,26 @@
         \ison
 
         \ison_align
-        r2 r1
-        g1 r4 r1 a1
+        r2 r2 r1
+        r2 g1 r4 r1 a1
 
         \ison_zero
-        a2 g1 r4 r1
+        r2 a2 g1 r4 r1
         \ison_align
         a1
 
         \ison_zero
-        a2 r2 r1 r4 r4 r2 r1
+        r2 a2 r2 r1 r2 r4 r4 r2 r2 r1
         \ison_align
         g1
 
         \ison_zero
-        g2 r1 r4 r2 r2 r4 r4
+        r2 g2 r1 r4 r2 r2 r2 r4 r4
         \ison_align
         g1
 
         \ison_right
-        a2 r1 r4 r4
+        r2 a2 r2 r1 r4 r4
         \ison_align
         g1
         \ison_right
@@ -106,7 +116,7 @@
     \new Lyrics \lyricsto "melody" {
 
       \override LyricSpace.minimum-distance  = #7
-      \override LyricHyphen.minimum-distance = #7
+      % \override LyricHyphen.minimum-distance = #7
       \override Lyrics.LyricText.font-size = #1
 
       A -- men.

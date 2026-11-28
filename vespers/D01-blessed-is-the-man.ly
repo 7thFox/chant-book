@@ -12,41 +12,23 @@
         "First Kathisma"
       }
       \right-column {
-        \fontsize #8 \bold "C1"
+        \fontsize #8 \bold "D1"
         "Valaam Chant"
       }
     }
     \if \should-print-page-number \fill-line {
       \null
-      \line { C1 - \fromproperty #'page:page-number-string }
+      \line { D1 - \fromproperty #'page:page-number-string }
     }
   }
 
   evenHeaderMarkup = \markup {
     \if \should-print-page-number \fill-line {
-      \line { C1 - \fromproperty #'page:page-number-string }
+      \line { D1 - \fromproperty #'page:page-number-string }
       \null
     }
   }
 }
-
-% \paper {
-%     oddFooterMarkup = \markup {
-%     \fill-line {
-%       ""
-%       \italic "DRAFT"
-%       ""
-%     }
-%   }
-
-%   evenFooterMarkup = \markup {
-%     \fill-line {
-%       ""
-%       \italic "DRAFT"
-%       ""
-%     }
-%   }
-% }
 
 \layout {
   \context {
@@ -54,28 +36,11 @@
     \override NonMusicalPaperColumn.line-break-permission = ##f
   }
 }
-% \paper {
-%   systems-per-page = 6
-% }
 
 \layout {
-  \context {
-    \Score
-    % \override SpacingSpanner.common-shortest-duration = #(ly:make-moment 1/2)
-    % \override SpacingSpanner.packed-spacing = ##t
-    % \override SpacingSpanner.uniform-stretching = ##f
-    % \override SpacingSpanner.spacing-increment = #0
-    % \override SpacingSpanner.shortest-duration-space = #0.5
-  }
-}
-
-\layout {
-  \override Staff.StaffSymbol.thickness = 0.5
   \context {
     \Lyrics
     \override LyricText.font-size = #1
-    % \override LyricHyphen.minimum-distance = #7
-    % \override LyricSpace.minimum-distance =  #7
   }
 }
 
