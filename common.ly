@@ -39,6 +39,7 @@ ison = {
   \omit Voice.Rest
   \override NoteHead.color = #chant_red
   \override Stem.stencil = ##f
+  \override Stem.transparent = ##t
   \override NoteHead.stencil = #(lambda (grob)
     (ly:stencil-scale
       (grob-interpret-markup grob (markup #:musicglyph "noteheads.s0mi"))
