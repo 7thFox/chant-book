@@ -32,7 +32,7 @@
 \layout {
   \context {
     \Score
-    % \override NonMusicalPaperColumn.line-break-permission = ##f
+    \override NonMusicalPaperColumn.line-break-permission = ##f
   }
 }
 
@@ -52,101 +52,110 @@
         \melody
 
         \key f \major
-        % \clef treble
+        \clef treble
         \oneVoice
 
           \startGroup
-          g'2 g4 g a g f
+          g'2 s2 g4 g s2 a4 s2 g4 s2 f4
           \stopGroup
-          g
-          a bes (c)
-        \break
+          s2 g4 a4 s2 bes4 (c4)
           bes2 \breathe
-
-          bes4 a g a bes a8 ([g]) f4 g2 \breathe
         \break
 
-          g4 (a) bes (c) bes a c8 ([bes a c]) bes2 \breathe
-
-          bes4 (a) g
+          bes4 s2 a4 s2 g4 a4 bes4 s2 a8 ([g8]) f4 g2 s2 \breathe
+          g4 (a4) bes4 (c4)
         \break
-          a bes2 \breathe
 
-          g4 a bes (c) bes a bes a g
+          bes4 a4 s2 c8 ([bes a c]) bes2 s2
+          \breathe
+
+          bes4 (a4) s2 g4 a4 s2 bes2 \breathe
         \break
-          a4 c (bes8 [a] bes4.) \breathe
 
-          a8 bes4 c d c bes a
+          g4 s2 a4 s2 bes4 (c4) s2 bes4 s2 a4 s2 bes4 a4 s2 g4
+          s2 a4
         \break
-          bes4 \breathe
+          c4 (bes8 [a] bes4.) s2 \breathe
 
-          a4 bes8 ([c bes a])
+          a8 s2 bes4 s2 c4 d4 s2 c4 s2 bes4 a4 s2 bes4 \breathe
+
+        \break
+          a4 s2 bes8 ([c bes a])
 
           \once \override HorizontalBracketText.text = "Un."
           \startGroup
-          g8 ([f \stopGroup g a ]) bes4 \breathe
+          g8 ([f \stopGroup g a ]) s2 bes4 s2 \breathe
 
-          g4 a a
+          g4 s2 a4 a4 s2
+          a4 (bes) a8 ([g] f4)
         \break
-          a4 (bes) a8 ([g] f4) g2 \breathe
+          g2 s2 \breathe
 
-          g4 a bes c bes c d (c)
+          g4 s2 a4 s2 bes4 s2 c4 s2 bes4 s2 c4 s2 d4 (c4) s2 bes4 (a)
         \break
-          bes4 (a) g a c8 ([bes a c] bes4.) \breathe
+          g4 s2 a4 s2 c8 ([bes a c] bes4.) s2 \breathe
 
-          a8 bes4 c d (ees8 [f])
+          a8 s2 bes4 c4 s2 d4 (ees8 [f]) d4 (c) \breathe
+
         \break
-          d4 (c) \breathe
+          bes4 (a) s2 c4 s2 bes8 ([a]) s2 bes2 s2 \breathe
 
-        bes4 (a) c bes8 ([a]) bes2 \breathe
+        bes4 (c bes a) g8 ([f] g4) s2
+        a8 ([bes] a4)
 
-        bes4 (c bes a) g8 ([f] g4)
       \break
-        a8 ([bes] a4) c4 (bes8 [a] bes4) \breathe
+        c4 (bes8 [a] bes4) s2 \breathe
 
         \textMark "rit."
-        bes4 a g f g c
-      \break
-        bes4 a2 g2. \bar "|."
+        bes4 a4 s2 g4 s2 f4 s2 g4 s2
+        c4 bes4 a2 s2 g2. \bar "|."
 
       }
       \new Voice = "ison" \relative c'
       {
         \ison
         \clef treble
+        % \undo \omit Voice.Rest
 
-        r2 r4 r r r r
         \ison_right
-        g'4 r4 r r r2
+        r2 r2 r4 r r2 r4 r2 r4 r2 r4 r2
+        g'4
 
-        r4 r r
         \ison_zero
-        f4
-        r4 r r
-        \ison_right g2
-
-        r4 r r r r r r r r2 r4 r r
-        r4 r2 r4 r r r r r r r r
-        r4 r r r r r r r r r r
-        r4 r r r r
-        \ison_right
-        g4 r4
-
-        r4 \ison_zero f4 r4
-        r4 r r r \ison_right g2
-
-        r4 r r r r r r r
-        r r r r r r r r r r r r
-        r r r r r r r r r r r r r
-        r r r r r r r r r
-
-        \ison_right
+        r4 r2 r4 r r2
+        r4 r2 r4 r2 r4
         f4
 
-        r4 r r r2
-        \override NoteColumn.force-hshift = #-0.5
+        \ison_right
+        r4 r2 r4 r4
         g2
 
+        \ison_right
+        r2 r2 r2
+        r2 r2 r2 r2 r2r2 r2 r2 r2 r2
+        r4 r2 r4 r2 r2 r2 r4 r2 r4 r2 r2 r2 r4 r2 r4
+        r2 r4. r2 r8 r2 r4 r2 r2 r2 r4 r2 r2 r2 r4
+        r4 r2 r2 r4
+        g8 r8 % Father after unison
+
+        \ison_zero
+        r2 r4 r2 r4 r2
+        f4 % HO (ly)
+
+        \ison_right
+        r4 r2 r2 r2
+        g2 % God
+
+        \ison_right
+        r2 r4 r2 r4 r2 r4 r2 r4 r2 r4 r2 r4 r2 r2 r2 r2
+        r4 r2 r4 r2 r2 r4. r2 r8 r2 r2 r2 r2 r2
+        r2 r2 r4 r2 r4 r2 r2 r2 r1 r2 r2 r2
+        r2 r4 r2 r4 r4 r2 r4 r2
+        f4 % world
+
+        \ison_left
+        r2 r4 r2 r1 r2
+        g2.
       }
     >>
 
@@ -180,5 +189,5 @@
 
 
 \paper {
-  systems-per-page = 11
+  systems-per-page = 10
 }

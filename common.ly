@@ -37,6 +37,7 @@ ison = {
   \clef alto
   \omit Staff.TimeSignature
   \omit Voice.Rest
+  \omit Dots
   \override NoteHead.color = #chant_red
   \override Stem.stencil = ##f
   \override Stem.transparent = ##t
