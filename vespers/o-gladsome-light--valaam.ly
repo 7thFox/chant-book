@@ -36,7 +36,7 @@
         f2. e4 f2 (e4) e4 d (e) f2 (e4) d2 (c) d4 e f2 e \break
         d4 (e) f2 (e4) f8 [(e)] d1 \bar "|" d4 c d2 d4 e f e \break
         e4 f8 [(e)] d2 \bar "|" d4 d e f2 e4 e (f) e4 d2 (c d) d4 (e) \break
-        f2 (g) f4 (g) f (e) f2. e4 f2. (e4) f8 [(e)] d2 c d1 \bar "|"
+        f2 (g) f4 (g) f (e) f2. e4 f2. (e4) f8 [(e)] d2 (c4) c d1 \bar "|"
         d4 (e f2.) e4 e f8 [(e)] d2 d4 (e) f2 e4 f8 [(e)] d4 (e) f2. f4 \break
         g2 (f2) e4 f8 ([e] d2) c \bar "|" d4 (e) f2. e4 f2. e4 e f8 ([e]) \break
         d2 (c d1) \noBreak \bar "|" d2 (c) d e f (g f) e f c4 c d1 \bar "|."
