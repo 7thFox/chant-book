@@ -1,23 +1,5 @@
 \include "common.ly"
 
-\paper {
-    oddFooterMarkup = \markup {
-    \fill-line {
-      ""
-      \italic "DRAFT"
-      ""
-    }
-  }
-
-  evenFooterMarkup = \markup {
-    \fill-line {
-      ""
-      \italic "DRAFT"
-      ""
-    }
-  }
-}
-
 \layout {
   \context {
     \Score
@@ -53,7 +35,7 @@
         c4 c bes2 a2 \bar "||"
 
         bes2 (c2) a4 a a4 bes4 c4 d2 \bar "|"
-        c4 c bes2 bes a1 \bar "|."
+        c4 c s2 bes2 s2 bes s2 a1 \bar "|."
 
       }
       \new Voice = "alto" \relative c'
@@ -68,7 +50,7 @@
         a4 a g2 f2 \bar "||"
 
         g2 (a2) f4 f f4 g4 a4 bes2 \bar "|"
-        a4 a g2 g f1 \bar "|."
+        a4 a s2 g2 s2 g s2 f1 \bar "|."
       }
     >>
 
@@ -121,7 +103,7 @@
         f4 f e2 c2 \bar "||"
 
         e2 (f) <f c>4 <f c> <f c> f4 f f2 \bar "|"
-        f4 f e2 e c1 \bar "|."
+        f4 f s2 e2 s2 e s2 c1 \bar "|."
 
       }
 
@@ -139,122 +121,118 @@
         f4 f c2 f2 \bar "||"
 
         c2 (f) f4 f f f f <bes bes,>2 \bar "|"
-        f4 f c2 c f1 \bar "|."
+        f4 f s2 c2 s2 c s2 f1 \bar "|."
       }
     >>
 
   >>
 }
 
+\pageBreak
+\markup \fill-line {
+  \null
+  \center-column {
+    \fontsize #4 \bold "Resurrectional Kontakion"
+    "Tone 2"
+  }
+  \right-column {
+    \fontsize #8 \bold "F22"
+  }
+}
 
-% \markup \fill-line {
-%   \null
-%   \center-column {
-%     \fontsize #4 \bold "Resurrectional Kontakion"
-%     "Tone 2"
-%   }
-%   \right-column {
-%     \fontsize #8 \bold "F22"
-%   }
-% }
+\score {
+  <<
+    \new Staff <<
+      \new Voice = "soprano" \relative c''
+      {
+        \key f \major
+        \voiceOne
+        \cadenzaOn
+        \omit Staff.TimeSignature
 
-% \score {
-%   <<
-%     \new Staff <<
-%       \new Voice = "soprano" \relative c''
-%       {
-%         \key f \major
-%         \voiceOne
-%         \cadenzaOn
-%         \omit Staff.TimeSignature
+        a2 s2 a4 a4 bes4 s2 c2 (bes2) a2 \bar "|"
 
-%         g2 a a4 a bes c2 (bes) a2 \bar "|"
-%         a4 a g2. g4 f2 \bar "||"
+        \break
+        a4 a4 g2 g4 s2 g4 s2 g4 s2 f2 \bar "|"
 
-%         g2 a a4 a a bes c2 bes a2 \bar "|"
-%         a4 a g1 f2 \bar "||"
+        \break
+        g4 s2 a2 s2 a4 a4 s2 bes4 c2 s2 bes2 s2 a2 \bar "|"
 
-%         g4 g a2 a4 a a bes c2 bes a2 \bar "|"
-%         a4 a2 g4 a bes2 a4 bes a2 g4 g f1 \bar "|."
+        \break
+        a4 a4 s2 a2 a4 s2 g4 a4 s2 bes2 s2 a4 (bes4) a2 (g2) f1 \bar "|."
 
-%       }
-%       \new Voice = "alto" \relative c'
-%       {
-%         \voiceTwo
-%         \cadenzaOn
+      }
+      \new Voice = "alto" \relative c'
+      {
+        \voiceTwo
+        \cadenzaOn
 
-%         e2 f2 f4 f f4 f1 f2 \bar "|"
-%         f4 f4 e2. e4 c2 \bar "||"
+        f2 s2 f4 f4 f4 s2 f1 ~ f2 \bar "|"
 
-%         e2 f2 f4 f f f4 f2 f f2 \bar "|"
-%         f4 f4 e1 c2 \bar "||"
+        f4 f4 e2 e4 s2 e4 s2 e4 s2 c2 \bar "|"
 
-%         e4 e f2 f4 f f f4 f2 f f2 \bar "|"
-%         f4 f2 f4 f f2 f4 f f2 e4 e c1 \bar "|."
-%       }
-%     >>
+        e4 s2 f2 s2 f4 f4 s2 f4 f2 s2 f2 s2 f2 \bar "|"
 
-%     \new Lyrics \lyricsto "soprano" {
-%         WHEN THOU
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         DIDST_CONDESCEND_UNTO_DEATH,_O LIFE IM -- MOR -- TAL,
-%       \break
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         THOU_DIDST_SLAY_HELL_WITH_THE_LIGHTNING_FLASH_OF_THY DI -- VI -- NI -- TY,
-%       \break
-%         WHEN AL -- SO THOU DIDST RAISE UP THE DEAD
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         FROM_THE_INFER -- NAL RE -- GIONS,
-%       \break
-%         ALL THE POW -- ERS OF HEAV -- EN CRIED A -- LOUD:
-%         O LIFE -- GIVE -- ER CHRIST
-%       \break
-%         AND GOD, GLO -- RY TO THEE.
-%     }
+        f4 f4 s2 f2 f4 s2 f4 f4 s2 f2 s2 f2 f1 s1 \bar "|."
+      }
+    >>
+
+    \new Lyrics \lyricsto "soprano" {
+        HELL
+          \once \override LyricText.self-alignment-X = #LEFT
+        BECAME_AFRAID_O_AL -- MIGHT -- Y SAV -- IOR,
+
+          \once \override LyricText.self-alignment-X = #LEFT
+        SEEING_THE_MIRACLE_OF_THY_RE -- SUR -- REC -- TION FROM THE TOMB!
+
+        THE DEAD
+          \once \override LyricText.self-alignment-X = #LEFT
+        AROSE!_CREATION,_WITH_ADAM,_BEHELD_THIS AND RE -- JOICED WITH THEE!
+
+          \once \override LyricText.self-alignment-X = #LEFT
+        AND_THE_WORLD,_O MY SAV -- IOR, PRAIS -- ES THEE FOR -- EV -- ER.
+    }
 
 
-%     \new Staff <<
+    \new Staff <<
 
-%       \new Voice = "tenor" \relative c'
-%       {
-%         \key f \major
-%         \cadenzaOn
-%         \voiceOne
-%         % \clef "treble_8"
-%         \clef bass
-%         \omit Staff.TimeSignature
+      \new Voice = "tenor" \relative c'
+      {
+        \key f \major
+        \cadenzaOn
+        \voiceOne
+        % \clef "treble_8"
+        \clef bass
+        \omit Staff.TimeSignature
 
-%         c2 c c4 c d ees2 (d2) c2 \bar "|"
-%         c4 c4 c2. bes4 a2 \bar "||"
+        c2 s2 c4 c4 d4 s2 ees2 (d2) c2 \bar "|"
 
-%         c2 c c4 c c d ees2 d2 c2 \bar "|"
-%         c4 c4 c2. (bes4) a2 \bar "||"
+        c4 c4 bes2 bes4 s2 bes4 s2 bes4 s2 a2 \bar "|"
 
-%         c4 c c2 c4 c c d ees2 d2 c2 \bar "|"
-%         c4 c2 bes4 c4 d2 c4 d c2 c4 bes4 a1 \bar "|."
-%       }
+        bes4 s2 c2 s2 c4 c4 s2 d4 ees2 s2 d2 s2 c2 \bar "|"
 
-%       \new Voice = "bass" \relative c
-%       {
-%         \key f \major
-%         \voiceTwo
-%         \cadenzaOn
-%         \omit Staff.TimeSignature
+        c4 c4 s2 c2 c4 s2 bes4 c4 s2 d2 s2 c4 (d) c2. (bes4) a1 \bar "|."
+      }
 
-%         c2 f2 f4 f4 bes4 a2 (bes2) f2 \bar "|"
-%         f4 f4 c2. c4 f2 \bar "||"
+      \new Voice = "bass" \relative c
+      {
+        \key f \major
+        \voiceTwo
+        \cadenzaOn
+        \omit Staff.TimeSignature
 
-%         c2 f2 f4 f f4 bes4 a2 bes2 f2 \bar "|"
-%         f4 f4 c1 f2 \bar "||"
+        f2 s2 f4 f4 bes4 s2 a2 (bes2) f2 \bar "|"
 
-%         c4 c f2 f4 f f4 bes4 a2 bes2 f2 \bar "|"
-%         f4 f2 g4 f bes2 f4 bes <c c,>2 c,4 c f1 \bar "|."
+        f4 f4 c2 c4 s2 c4 s2 c4 s2 f2 \bar "|"
 
-%       }
-%     >>
+        c4 s2 f2 s2 f4 f4 s2 bes4 a2 s2 bes2 s2 f2 \bar "|"
 
-%   >>
-% }
+        f4 f4 s2 f2 f4 s2 g4 f4 s2 bes2 s2 f4 (bes4) c2 (c,2) f1 \bar "|."
+      }
+    >>
+
+  >>
+}
 
 \paper {
   systems-per-page = 6
