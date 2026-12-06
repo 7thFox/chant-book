@@ -1,11 +1,18 @@
 \include "common.ly"
 
-#(set-global-staff-size 24)
+% #(set-global-staff-size 24)
 
 \header {
   title    = "Prayer After Meals"
   subtitle = "Tone 8"
   % composer = "Valaam Chant"
+}
+
+\layout {
+  \context {
+    \Score
+    \override NonMusicalPaperColumn.line-break-permission = ##f
+  }
 }
 
 \score  {
@@ -40,32 +47,38 @@
     >>
 
     \new Lyrics \lyricsto "soprano" {
-      We thank Thee, O Christ our God,
 
-      that Thou hast
-      \once \override LyricText.self-alignment-X = #LEFT
-      sat -- is -- fied
-      \once \override LyricText.self-alignment-X = #LEFT
-      us_with_Thine earth -- ly gifts;
+        \override LyricText.font-size = #0
 
-      de -- prive us
-      \once \override LyricText.self-alignment-X = #LEFT
-      not of Thy
-      \once \override LyricText.self-alignment-X = #LEFT
-      heavenly king -- dom,
+        We thank Thee, O Christ our God,
 
-      but as Thou
-      \once \override LyricText.self-alignment-X = #LEFT
-      came -- est a-
-      mong
-      \once \override LyricText.self-alignment-X = #LEFT
-      Thy_disciples,_O_Saviour,_and
+        that Thou hast
+        \once \override LyricText.self-alignment-X = #LEFT
+        sat -- is -- fied
+      \break
+        \once \override LyricText.self-alignment-X = #LEFT
+        us_with_Thine earth -- ly gifts;
+
+        de -- prive us
+        \once \override LyricText.self-alignment-X = #LEFT
+        not of Thy
+        \once \override LyricText.self-alignment-X = #LEFT
+        heavenly
+      \break
+        king -- dom,
+
+        but as Thou
+        \once \override LyricText.self-alignment-X = #LEFT
+        came -- est a-
+        mong
+        \once \override LyricText.self-alignment-X = #LEFT
+        Thy_disciples,_O_Saviour,_and
 
       \break
-      \once \override LyricText.self-alignment-X = #LEFT
-      gavest_them peace,
-      \once \override LyricText.self-alignment-X = #LEFT
-      come to us and save us.
+        \once \override LyricText.self-alignment-X = #LEFT
+        gavest_them peace,
+        \once \override LyricText.self-alignment-X = #LEFT
+        come to us and save us.
     }
 
     \transpose g f
@@ -97,4 +110,26 @@
       }
     >>
   >>
+}
+
+\markup {
+  \override #'(line-width . 48) \column
+  {
+    \justify {
+      "    "
+      Glory to the Father, and to the Son, and to the Holy Spirit.
+      Now and ever and unto ages of ages. Amen.
+    }
+    \vspace #0.5
+    \justify {
+      "    " Lord have mercy.
+      \with-color #chant_red { Thrice. }
+    }
+    \vspace #0.5
+    \justify {
+      "    "
+      \with-color #chant_red { Priest: }
+      Blessed is God, Who has fed and nourished us with His bountiful gifts by His grace and compassion always, now and ever and unto ages of ages. Amen.
+    }
+  }
 }
