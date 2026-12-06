@@ -150,16 +150,13 @@
         \cadenzaOn
         \omit Staff.TimeSignature
 
-        a2 s2 a4 a4 bes4 s2 c2 (bes2) a2 \bar "|"
+        a2 a4 a4 bes4 c2 (bes2) a2 \bar "|"
 
-        \break
-        a4 a4 g2 g4 s2 g4 s2 g4 s2 f2 \bar "|"
+        a4 a a4 g2 g4 g4 g4 f2 \bar "|"
 
-        \break
-        g4 s2 a2 s2 a4 a4 s2 bes4 c2 s2 bes2 s2 a2 \bar "|"
+        g4 a2 a4 a a4 bes4 c2 bes2 a2 \bar "|"
 
-        \break
-        a4 a4 s2 a2 a4 s2 g4 a4 s2 bes2 s2 a4 (bes4) a2 (g2) f1 \bar "|."
+        a4 a4 a2 a4 g4 a4 s2 bes2 s2 a4 (bes4) a2 (g2) f1 \bar "|."
 
       }
       \new Voice = "alto" \relative c'
@@ -167,13 +164,13 @@
         \voiceTwo
         \cadenzaOn
 
-        f2 s2 f4 f4 f4 s2 f1 ~ f2 \bar "|"
+        f2 f4 f4 f4 f1 ~ f2 \bar "|"
 
-        f4 f4 e2 e4 s2 e4 s2 e4 s2 c2 \bar "|"
+        f4 f f4 e2 e4 e4 e4 c2 \bar "|"
 
-        e4 s2 f2 s2 f4 f4 s2 f4 f2 s2 f2 s2 f2 \bar "|"
+        e4 f2 f4 f f4 f4 f2 f2 f2 \bar "|"
 
-        f4 f4 s2 f2 f4 s2 f4 f4 s2 f2 s2 f2 f1 s1 \bar "|."
+        f4 f4 f2 f4 f4 f4 s2 f2 s2 f2 f1 s1 \bar "|."
       }
     >>
 
@@ -183,14 +180,21 @@
         BECAME_AFRAID_O_AL -- MIGHT -- Y SAV -- IOR,
 
           \once \override LyricText.self-alignment-X = #LEFT
-        SEEING_THE_MIRACLE_OF_THY_RE -- SUR -- REC -- TION FROM THE TOMB!
+        SEEING_THE_MIRACLE_OF_THY
+      \break
+        RE -- SUR -- REC -- TION FROM THE TOMB!
 
         THE DEAD
           \once \override LyricText.self-alignment-X = #LEFT
-        AROSE!_CREATION,_WITH_ADAM,_BEHELD_THIS AND RE -- JOICED WITH THEE!
+        AROSE!_CREATION,_WITH_ADAM,
+      \break
+          \once \override LyricText.self-alignment-X = #LEFT
+        BEHELD_THIS AND RE -- JOICED WITH THEE!
 
           \once \override LyricText.self-alignment-X = #LEFT
-        AND_THE_WORLD,_O MY SAV -- IOR, PRAIS -- ES THEE FOR -- EV -- ER.
+        AND_THE_WORLD,_O MY SAV -- IOR,
+      \break
+        PRAIS -- ES THEE FOR -- EV -- ER.
     }
 
 
@@ -205,13 +209,13 @@
         \clef bass
         \omit Staff.TimeSignature
 
-        c2 s2 c4 c4 d4 s2 ees2 (d2) c2 \bar "|"
+        c2 c4 c4 d4 ees2 (d2) c2 \bar "|"
 
-        c4 c4 bes2 bes4 s2 bes4 s2 bes4 s2 a2 \bar "|"
+        c4 c c4 bes2 bes4 bes4 bes4 a2 \bar "|"
 
-        bes4 s2 c2 s2 c4 c4 s2 d4 ees2 s2 d2 s2 c2 \bar "|"
+        bes4 c2 c4 c c4 d4 ees2 d2 c2 \bar "|"
 
-        c4 c4 s2 c2 c4 s2 bes4 c4 s2 d2 s2 c4 (d) c2. (bes4) a1 \bar "|."
+        c4 c4 c2 c4 bes4 c4 s2 d2 s2 c4 (d) c2. (bes4) a1 \bar "|."
       }
 
       \new Voice = "bass" \relative c
@@ -221,13 +225,13 @@
         \cadenzaOn
         \omit Staff.TimeSignature
 
-        f2 s2 f4 f4 bes4 s2 a2 (bes2) f2 \bar "|"
+        f2 f4 f4 bes4 a2 (bes2) f2 \bar "|"
 
-        f4 f4 c2 c4 s2 c4 s2 c4 s2 f2 \bar "|"
+        f4 f f4 c2 c4 c4 c4 f2 \bar "|"
 
-        c4 s2 f2 s2 f4 f4 s2 bes4 a2 s2 bes2 s2 f2 \bar "|"
+        c4 f2 f4 f f4 bes4 a2 bes2 f2 \bar "|"
 
-        f4 f4 s2 f2 f4 s2 g4 f4 s2 bes2 s2 f4 (bes4) c2 (c,2) f1 \bar "|."
+        f4 f4 f2 f4 g4 f4 s2 bes2 s2 f4 (bes4) c2 (c,2) f1 \bar "|."
       }
     >>
 
