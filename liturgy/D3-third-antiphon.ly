@@ -200,7 +200,7 @@
         GLORY_TO_THE_FATHER_AND_TO
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        THE_SON_AND_TO_THE_HO -- LY SPI -- RIT
+        THE_SON_AND_TO_THE HOLY SPI -- RIT
 
           \once \override LyricText.self-alignment-X = #LEFT
         BOTH_NOW_AND_EVER_AND_UNTO
