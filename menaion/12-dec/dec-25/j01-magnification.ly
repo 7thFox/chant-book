@@ -48,29 +48,51 @@
   systems-per-page = 6
 }
 
-\markup { "" \vspace #0.25 }
-\markup \with-color #chant_red \fontsize #-2 {
-  The choir begins at rehearsal B after the priest.
-}
-\markup { "" \vspace #0.25 }
-
 \score {
   \layout { ragged-last = ##f }
   <<
+    \transpose c f
     \new Staff \with { \consists Merge_rests_engraver }
     <<
       \accidentalStyle modern-cautionary
-      \new Voice = "soprano" \relative c''
+      \new Voice = "soprano" \relative c'
+      {
+        \voiceOne
+        \cadenzaOn
+
+        e4 (f) g2 f e
+        f4 (g) a g f (e) f2
+        g2 f2 f4 (e f g a2) g f2. r4
+
+        e4 (f) g2 g g g g g g4 (e f g a g) f (e) f2
+        g2 f f f f f4 (e) f (g) a1 bes2 bes a (g) f1
+
+        e4 e e4 e2 e f1
+        e4 e e4 e2
+        e4 e e4 e2. e4 e2
+        e4 e4 e2 e2 f1
+      }
+      \new Voice = "alto" \relative c'
       {
         \key c \major
-        \voiceOne
+        \voiceTwo
         \cadenzaOn
         \omit Staff.TimeSignature
 
+        \textMark \markup \column
+        {
+          \with-color #chant_red \fontsize #-2 {
+            "The choir begins at rehearsal B after the priest."
+          }
+          \vspace #0.5
+          \fontsize #-2 "        Alto Melody"
+        }
+
+        \tweak extra-offset #'(0 . -6)
         \mark \default
         c4 (d) e2 d cis \bar "|"
         d4 (e) f e d (cis) d2 \bar "|"
-        e2 d d4 (cis d e f2) e2 d2. r4 \bar "|"
+        e2 d d4 (cis! d e f2) e2 d2. r4 \bar "|"
 
         c4 (d) e2 e e e e e e4 (c d e f e) d (cis) d2 \bar "|"
         e2 d d d d
@@ -95,26 +117,9 @@
         c4 c c4 c2. c4 c2 \bar "|"
         c4 c4 cis2 cis d1 \bar "|."
       }
-      \new Voice = "alto" \relative c'
-      {
-        \voiceTwo
-        \cadenzaOn
-
-        e4 (f) g2 f e
-        f4 (g) a g f (e) f2
-        g2 f2 f4 (e f g a2) g f2. r4
-
-        e4 (f) g2 g g g g g g4 (e f g a g) f (e) f2
-        g2 f f f f f4 (e) f (g) a1 bes2 bes a (g) f1
-
-        e4 e e4 e2 e f1
-        e4 e e4 e2
-        e4 e e4 e2. e4 e2
-        e4 e4 e2 e2 f1
-      }
     >>
 
-    \new Lyrics \lyricsto "soprano" {
+    \new Lyrics \lyricsto "alto" {
 
         We mag -- ni -- fy, we mag -- ni -- fy Thee,
         O life -- giv -- er Christ,
@@ -142,6 +147,7 @@
         Alleluia,_Alleluia,_Alleluia,_Glory to Thee, O God.
     }
 
+    \transpose c f
     \new Staff \with { \consists Merge_rests_engraver }
     <<
       \accidentalStyle modern-cautionary
@@ -175,18 +181,18 @@
         \cadenzaOn
         \omit Staff.TimeSignature
 
-        c2 c d <a a'>2
-        d4 (c) f c d (a) d2
-        cis2 d d4 (a d cis f2) cis2 d2. r4
+        c2 c d a2
+        d4 (c) <f f,> c d (a) d2
+        cis2 d d4 (a d cis <f f,>2) cis2 d2. r4
 
         c2 c c c c c c c1 (f4 c) d (a) d2
         cis2 d d d d
-        d4 (a) d (cis) f1 g2 g a (a,) d1
+        d4 (a) d (cis) f,1 g2 g a (a) d1
 
-        c4 c c4 <a a'>2 <a a'> d1
+        c4 c c4 a2 a d1
         c4 c c4 c2
         c4 c c4 c2. c4 c2
-        c4 c4 <a a'>2 <a a'> d1
+        c4 c4 a2 a d1
       }
     >>
 
