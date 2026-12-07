@@ -1,7 +1,5 @@
 \include "common.ly"
 
-% #(set-global-staff-size 24)
-
 \header {
   title    = "Prayer After Meals"
   subtitle = "Tone 8"
@@ -118,12 +116,13 @@
     \justify {
       "    "
       Glory to the Father, and to the Son, and to the Holy Spirit.
-      Now and ever and unto ages of ages. Amen.
+      Both now and ever and unto ages of ages. Amen.
     }
     \vspace #0.5
     \justify {
       "    " Lord have mercy.
       \with-color #chant_red { Thrice. }
+      Father, bless.
     }
     \vspace #0.5
     \justify {
