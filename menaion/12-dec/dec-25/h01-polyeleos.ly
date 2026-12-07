@@ -56,6 +56,8 @@
 \score {
   \layout {ragged-last = ##f }
   <<
+
+    \transpose f c
     \new Staff \with { \consists Merge_rests_engraver }
     <<
       \new Voice = "soprano" \relative c''
@@ -170,6 +172,7 @@
     }
 
 
+    \transpose f c
     \new Staff  \with { \consists Merge_rests_engraver }
     <<
       \new Voice = "tenor" \relative c'
