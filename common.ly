@@ -62,6 +62,10 @@ ison = {
     \Voice
     \consists "Horizontal_bracket_engraver"
   }
+  \context {
+    \Score
+    rehearsalMarkFormatter = #format-mark-box-alphabet
+  }
 }
 
 \layout {
