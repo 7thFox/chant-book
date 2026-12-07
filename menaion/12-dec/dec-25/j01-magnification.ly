@@ -44,15 +44,9 @@
   }
 }
 
-% \layout {
-%   \context {
-%     \Score
-%     % \override NonMusicalPaperColumn.line-break-permission = ##f
-%   }
-% }
-% \paper {
-%   systems-per-page = 5
-% }
+\paper {
+  systems-per-page = 6
+}
 
 \markup { "" \vspace #0.25 }
 \markup \with-color #chant_red \fontsize #-2 {
@@ -65,6 +59,7 @@
   <<
     \new Staff \with { \consists Merge_rests_engraver }
     <<
+      \accidentalStyle modern-cautionary
       \new Voice = "soprano" \relative c''
       {
         \key c \major
@@ -80,19 +75,24 @@
         c4 (d) e2 e e e e e e4 (c d e f e) d (cis) d2 \bar "|"
         e2 d d d d
         \break
-        d4 (cis) d (e) f1 g2 g f (e) d1 \bar "||"
+        d4 (cis!) d (e) f1 g2 g f (e) d1 \bar "||"
 
         \mark \default
         c4 c c4 cis2 cis d1 \bar "||"
+
+        \tweak extra-offset #'(-3 . 0.5)
         \textEndMark \markup {
           \fontsize #-2
           \with-color #chant_red
           "Go to beginning"
         }
 
+        \tweak extra-offset #'(0 . -2)
+        \mark \default
         c4 c c4 c2 \bar "||"
 
-        c4 c c4 c2. c4 c2 \bar "||"
+        \mark \default
+        c4 c c4 c2. c4 c2 \bar "|"
         c4 c4 cis2 cis d1 \bar "|."
       }
       \new Voice = "alto" \relative c'
@@ -142,10 +142,9 @@
         Alleluia,_Alleluia,_Alleluia,_Glory to Thee, O God.
     }
 
-
     \new Staff \with { \consists Merge_rests_engraver }
     <<
-
+      \accidentalStyle modern-cautionary
       \new Voice = "tenor" \relative c'
       {
         \key c \major
