@@ -32,7 +32,7 @@
     \new Lyrics \lyricsto "melody" {
       \override LyricText.font-size = #-3
       TE -- LO CHRI  -- STO -- VO, PRI -- EE -- MI -- TEH
-      EE -- STO -- CHIN -- KA BEZ -- SMET -- NA -- GO VOO -- SI -- TE.
+      EE -- STO -- CHNI -- KA BEZ -- SMET -- NA -- GO VKOO -- SI -- TE.
     }
   >>
 }
