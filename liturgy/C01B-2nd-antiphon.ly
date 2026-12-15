@@ -65,30 +65,34 @@
         Glory_to_the_Father,_and_to_the_Son,_and_to_the
         Ho -- ly Spi -- rit.
 
-      \break
 
+      \break
         Praise the Lord, O my soul,
           \once \override LyricText.self-alignment-X = #LEFT
         I_will_praise_the_Lord as long as I live;
-        I will
 
+
+        I will
       \break
         sing prais -- es to my God,
         while I have be -- ing.
+
+
           \once \override LyricText.self-alignment-X = #LEFT
         Put_not_your_trust in
-
       \break
         princ -- es in sons of men
           \once \override LyricText.self-alignment-X = #LEFT
         in_whom_there_is_no sal -- va -- tion.
+
+
           \once \override LyricText.self-alignment-X = #LEFT
         When_his_breath
-
       \break
         de -- parts he re -- turns to his earth;
           \once \override LyricText.self-alignment-X = #LEFT
         On_that_very_day_his plans per -- ish.
+
 
       \break
         The Lord will reign for -- ev -- er;

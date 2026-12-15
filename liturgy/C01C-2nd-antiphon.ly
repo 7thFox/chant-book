@@ -8,6 +8,7 @@
 }
 
 \score {
+  \layout { ragged-last = ##f }
   <<
     \new Staff <<
       \new Voice = "soprano" \relative c' {
@@ -59,39 +60,44 @@
 
     \new Lyrics \lyricsto "soprano" {
 
-      \once \override LyricText.self-alignment-X = #LEFT
-      GLORY_TO_THE_FATHER,_AND_TO_THE_SON,_AND_TO_THE
-      HO -- LY SPI -- RIT.
+          \once \override LyricText.self-alignment-X = #LEFT
+        Glory_to_the_Father,_and_to_the_Son,_and_to_the
+        Ho -- ly Spi -- rit.
+
 
       \break
+        Praise the Lord, O my soul,
+          \once \override LyricText.self-alignment-X = #LEFT
+        I_will_praise_the Lord as long as I live;
 
-      PRAISE THE LORD, O MY SOUL,
-      \once \override LyricText.self-alignment-X = #LEFT
-        I_WILL_PRAISE_THE LORD AS LONG AS I LIVE;
-      I WILL
+
+        I will
+      \break
+        sing prais -- es to my God,
+        while I have be -- ing.
+
+
+          \once \override LyricText.self-alignment-X = #LEFT
+        Put_not_your_trust in
+      \break
+        princ -- es in sons of men
+          \once \override LyricText.self-alignment-X = #LEFT
+        in_whom_there_is no sal -- va -- tion.
+
+
+          \once \override LyricText.self-alignment-X = #LEFT
+        When_his_breath
+      \break
+        de -- parts he re -- turns to his earth;
+          \once \override LyricText.self-alignment-X = #LEFT
+        On_that_very_day his plans per -- ish.
+
 
       \break
-      SING PRAIS -- ES TO MY GOD,
-        WHILE I HAVE BE -- ING.
-        \once \override LyricText.self-alignment-X = #LEFT
-      PUT_NOT_YOUR_TRUST IN
+        The Lord will reign for -- ev -- er;
+          \once \override LyricText.self-alignment-X = #LEFT
+        Thy_God,_O_Zion,_to_all gen -- er -- a -- tions.
 
-      \break
-      PRINC -- ES IN SONS OF MEN
-      \once \override LyricText.self-alignment-X = #LEFT
-        IN_WHOM_THERE_IS NO SAL -- VA -- TION.
-      \once \override LyricText.self-alignment-X = #LEFT
-      WHEN_HIS_BREATH
-
-      \break
-      DE -- PARTS HE RE -- TURNS TO HIS EARTH;
-      \once \override LyricText.self-alignment-X = #LEFT
-        ON_THAT_VERY_DAY HIS PLANS PER -- ISH.
-
-      \break
-      THE LORD WILL REIGN FOR -- EV -- ER;
-      \once \override LyricText.self-alignment-X = #LEFT
-        THY_GOD_O_ZION,_TO_ALL GEN -- ER -- A -- TIONS.
     }
 
     \new Staff <<
