@@ -24,7 +24,7 @@
 
 \score {
   <<
-    \transpose g f
+    \transpose g bes
     \new Staff <<
       \new Voice = "soprano" \relative c''
       {
@@ -102,7 +102,7 @@
         them that hon -- or Thee.
     }
 
-    \transpose g f
+    \transpose g bes
     \new Staff <<
 
       \new Voice = "tenor" \relative c'
