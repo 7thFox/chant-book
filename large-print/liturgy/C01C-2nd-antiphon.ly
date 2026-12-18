@@ -1,6 +1,5 @@
 \include "common.ly"
 
-
 #(set-global-staff-size 28)
 
 \layout {
