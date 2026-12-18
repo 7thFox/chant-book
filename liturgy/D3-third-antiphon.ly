@@ -96,7 +96,7 @@
         <g e>4 <g e>4 <g e>4 <g e>4 f2 f4 f f f2 \bar "||"
 
         % REJOICE...
-        f4 f f2 f e <g e>  \bar "|"
+        f4 f f2 f4 f e2 (<g e>)  \bar "|"
         <g e>4 <g e>4 f2 f2 \bar "||"
 
         f4 f f f1 e2 (<g e>)  \bar "||"
