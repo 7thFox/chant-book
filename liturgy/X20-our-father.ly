@@ -27,6 +27,18 @@
   }
 }
 
+\paper {
+  my_footer = \markup {
+    \fill-line {
+      \fontsize #-1 \italic "Rev. 2026-12-20"
+      % "DRAFT"
+      ""
+    }
+  }
+  oddFooterMarkup  = #my_footer
+  evenFooterMarkup = #my_footer
+}
+
 \layout {
   ragged-last = ##f
 }
@@ -185,21 +197,21 @@
   \column
   {
     \vspace #0.5
-    \wordwrap { \concat {\underline {ot} -che} nash, }
+    \wordwrap { \concat {\underline {Ot} -che} nash, }
     \vspace #0.75
-    \wordwrap { i-zhe ye-si na ne-be-sekh }
+    \wordwrap { i-zhe ye-si na ne-be-sek }
     \vspace #0.75
-    \wordwrap { da svya-tit-sya i-mya tvo-ye da pri-i-det \underline tsa - rstvi-ye tvo-ye }
+    \wordwrap { da svya-tit-sya i-mya tvo-ye da pri-i-det \underline tsar - svi-ye tvo-ye }
     \vspace #0.75
-    \wordwrap { da bu-det vo-lya tvo-ya ya-ko na \concat { ne-be- \underline {si}} i na zem-li }
+    \wordwrap { da bu-det vol-ya tvo-ya ya-ko na \concat { ne-be- \underline {si}} i na zem-li }
     \vspace #1.25
-    \wordwrap { khleb nash na-shchust-ny \underline dazhd nam dnes }
+    \wordwrap { kleb nash na-sush-ni \underline dazd nam dnes }
     \vspace #1.25
     \wordwrap { i o-sta-vi nam dol-gi \concat { \underline {na}-shya,} }
     \vspace #0.75
-    \wordwrap { ya-ko-zhe i my o-stav-lya-yem dolzh-ni-kom \concat { \underline {na}-shim} }
+    \wordwrap { ya-ko-zhe i mi o-stav-le-em dolz-ni-kom \concat { \underline {na}-shim} }
     \vspace #1.0
-    \wordwrap { i ne ve-di nas vo \concat { is-ku- \underline {she} -ni-ye } }
+    \wordwrap { i ne ve-di nas vo \concat { is-ku- \underline {sheh} -ni-ye } }
     \vspace #0.75
     \wordwrap { no iz-ba-vi nas ot \concat { lu- \underline {ka}-va-go} }
     \vspace #0.75
@@ -263,13 +275,13 @@
     } \vspace #0.5 \wordwrap {
       \concat{\underline{Fa}-ka-se} vo-yah \concat{\underline{tah},}
     } \vspace #0.5 \wordwrap {
-      Pre-koom in \concat{\underline{cher}} shi peh \concat{pa-\underline{munt}.}
+      Pre-koom in \concat{\underline{cher}} \underline{shi} peh \concat{pa-\underline{munt}.}
     } \vspace #0.5 \wordwrap {
       \concat{\underline{Peh}-ne} \concat{\underline{nos}-\underline{tra}} cha deh \concat{pu-ru-\underline{ra}}
     } \vspace #0.5 \wordwrap {
       \concat{\underline{Deh}-ne-oh} no-uh \concat{\underline{ahs}-\underline{tuhz}.}
     } \vspace #0.5 \wordwrap {
-      Shi ne \concat{\underline{yar}-ta} \concat{\underline{no}-a} gre-sheh-li-leh \concat{\underline{nos}-treh,}
+      Shi ne \concat{\underline{yar}-ta} \concat{\underline{no}-a} gre-sheh-li-leh \concat{\underline{nos}-tri,}
     } \vspace #0.5 \wordwrap {
       Pre-koom shi no \concat{yer-\underline{tehm}} \concat{gre-\underline{shi}-ti-lor} \concat{\underline{nos}-\underline{tri}.}
     } \vspace #0.5 \wordwrap {
