@@ -111,13 +111,13 @@
       \skip 1
       \skip 1
       % Свѧ -- тыи Бо -- же,
-      (SVYA -- TI BO-ZHYE,
+      SVYA -- TI BO-ZHYE,
       % Свѧ -- тыи Крѣп -- ки -- и,
       SVYA -- TI KREP -- KI
       % Свѧ -- тыи Без -- смерт -- ны -- и,
       SVYA -- TI BEZ -- SMET -- NI,
       % по -- ми -- лꙋ -- и насъ.
-      PO -- MI -- LOO __ \skip 1 NAS.)
+      PO -- MI -- LOO __ \skip 1 NAS.
     }
 
 
@@ -138,8 +138,8 @@
         b2. b4 b2 b2
         d2 d4 d d2 d4 b4 b2 b4 b b1 \bar ":|."
 
-        d4 d d2 d2 \bar "|"
-        d4 d d2 d4 d d2 \bar "|"
+        b4 b b2 b2 \bar "|"
+        b4 b b2 b4 b b2 \bar "|"
         d2 d4 d d2 d4 b4 b2 b4 b b1 \bar "|."
       }
 
@@ -152,11 +152,11 @@
         e2 e2 \bar ".|:"
         e2. e4 b2 (c8 b4.)
         b2. g4 e'2 e2
-        d2 d4 d g2 b4 e, b2 b4 b e1 \bar ":|."
+        d2 d4 d g2 d4 e b2 b4 b e1 \bar ":|."
 
         e4 e e2 b2 \bar "|"
         b4 b e2 e4 e e2 \bar "|"
-        d2 d4 d g2 b4 e, b2 b4 b e1 \bar "|."
+        d2 d4 d g2 d4 e b2 b4 b e1 \bar "|."
 
 
       }
