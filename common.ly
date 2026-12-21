@@ -65,7 +65,7 @@ ison = {
   \context {
     \Score
     rehearsalMarkFormatter = #format-mark-box-alphabet
-    \accidentalStyle neo-modern
+    \accidentalStyle neo-modern-voice
   }
 }
 
