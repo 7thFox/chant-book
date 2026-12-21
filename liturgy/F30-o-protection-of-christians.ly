@@ -24,15 +24,34 @@
 
 \score {
   <<
-    \transpose g bes
+    \transpose b a'
     \new Staff <<
-      \new Voice = "soprano" \relative c''
+      \new Voice = "soprano" \relative c'
       {
         \key g \major
         \voiceOne
         \cadenzaOn
         \omit Staff.TimeSignature
 
+        % Tenor originally
+        b4 b c d2 d c2 \bar "|"
+        a4 a b c c c b c2 (b) a2 \bar "||"
+
+        b4 b c d1 c2 \bar "|"
+        a4 a b c b c2 (b) a2 \bar "||"
+
+        b4 b c d2 d4 d d c2 \bar "|"
+        a4 a b c c b c2 (b) a2 \bar "||"
+
+        b4 b c d1 c2 \bar "|"
+        a4 b c (b c2) b a1 \bar "|."
+      }
+      \new Voice = "alto" \relative c'
+      {
+        \voiceTwo
+        \cadenzaOn
+
+        % Soprano originally
         g4 g a b2 b a2 \bar "|"
         fis4 fis g a a a g a2 (g) fis2 \bar "||"
 
@@ -45,26 +64,6 @@
         g4 g a b1 a2 \bar "|"
         fis4 g a (g a2) g2 fis1 \bar "|."
 
-      }
-      \new Voice = "alto" \relative c'
-      {
-        \voiceTwo
-        \cadenzaOn
-
-        \accidentalStyle forget
-
-        d4 d d g2 gis2 e2 \bar "|"
-        d4 d d fis fis fis d d1 d2 \bar "|"
-
-        d4 d d g2 (gis2) e2 \bar "|"
-        d4 d d fis d d1 d2 \bar "|"
-
-        \accidentalStyle default
-        d4 d d g2 gis4 gis gis e2 \bar "|" \accidentalStyle forget
-        d4 d d fis fis d d1 d2 \bar "|"
-
-        d4 d d g2 (gis2) e2 \bar "|"
-        d4 d fis (d ~ d2) d2 d1 \bar "|."
       }
     >>
 
@@ -102,7 +101,7 @@
         them that hon -- or Thee.
     }
 
-    \transpose g bes
+    \transpose b a
     \new Staff <<
 
       \new Voice = "tenor" \relative c'
@@ -114,17 +113,22 @@
         \clef bass
         \omit Staff.TimeSignature
 
-        b4 b c d2 d c2 \bar "|"
-        a4 a b c c c b c2 (b) a2 \bar "||"
+        %alto originally
+        \accidentalStyle forget
 
-        b4 b c d1 c2 \bar "|"
-        a4 a b c b c2 (b) a2 \bar "||"
+        d4 d d g2 gis2 e2 \bar "|"
+        d4 d d fis fis fis d d1 d2 \bar "|"
 
-        b4 b c d2 d4 d d c2 \bar "|"
-        a4 a b c c b c2 (b) a2 \bar "||"
+        d4 d d g2 (gis2) e2 \bar "|"
+        d4 d d fis d d1 d2 \bar "|"
 
-        b4 b c d1 c2 \bar "|"
-        a4 b c (b c2) b a1 \bar "|."
+        \accidentalStyle default
+        d4 d d g2 gis4 gis gis e2 \bar "|" \accidentalStyle forget
+        d4 d d fis fis d d1 d2 \bar "|"
+
+        d4 d d g2 (gis2) e2 \bar "|"
+        d4 d fis (d ~ d2) d2 d1 \bar "|."
+
       }
 
       \new Voice = "bass" \relative c'
@@ -148,4 +152,21 @@
     >>
 
   >>
+}
+
+
+\paper {
+    oddFooterMarkup = \markup {
+    \fill-line {
+      \fontsize #-1 \italic "Rev. 2026-12-20"
+      ""
+    }
+  }
+
+  evenFooterMarkup = \markup {
+    \fill-line {
+      \fontsize #-1 \italic "Rev. 2026-12-20"
+      ""
+    }
+  }
 }
