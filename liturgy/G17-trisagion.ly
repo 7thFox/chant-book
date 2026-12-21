@@ -33,7 +33,7 @@
 
 \score {
   <<
-    \transpose g f
+    % \transpose g f
     \new Staff <<
       \new Voice = "soprano" \relative c''
       {
