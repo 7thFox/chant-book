@@ -7,22 +7,16 @@
   }
 }
 
-\paper {
-    oddFooterMarkup = \markup {
-    \fill-line {
-      ""
-      \italic "DRAFT"
-      ""
-    }
-  }
 
-  evenFooterMarkup = \markup {
+\paper {
+  my_footer = \markup {
     \fill-line {
-      ""
-      \italic "DRAFT"
+      \fontsize #-1 \italic "Rev. 2026-12-22"
       ""
     }
   }
+  oddFooterMarkup  = #my_footer
+  evenFooterMarkup = #my_footer
 }
 
 \score {
@@ -66,7 +60,7 @@
         bes4 bes4 c2. g4 g4 a2. a1 \bar "||"
 
         a4 a4 a4 bes2. bes4 bes4 bes1 \bar "|"
-        bes4 bes4 bes4 bes4 c2. c4 c4 c2. c2 \bar "||"
+        bes4 bes4 bes4 bes4 c2. g4 g4 a2. a2 \bar "||"
 
         % Rejoice...
         a4 a2 a4 a4 a4 a2 a4 a4 a1 \bar "|"
@@ -126,98 +120,98 @@
     \new Lyrics \lyricsto "soprano"
     {
           \once \override LyricText.self-alignment-X = #LEFT
-        IN_THY_KINGDOM
+        In_Thy_kingdom
           \once \override LyricText.self-alignment-X = #RIGHT
-        REMEMBER US O LORD,
-        WHEN THOU COM --
+        remember us O Lord,
+        when thou com --
           \once \override LyricText.self-alignment-X = #LEFT
-        EST_INTO THY
+        est_into Thy
       \break
-        KING -- DOM.
+        king -- dom.
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE_THE_POOR IN SPI -- RIT,
+        Blessed_are_the_poor in spi -- rit,
           \once \override LyricText.self-alignment-X = #LEFT
-        FOR_THEIRS_IS THE KING -- DOM OF
+        for_theirs_is the king -- dom of
       \break
-        HEAV -- EN.
+        heav -- en.
 
         \mark \markup \with-color #chant_red { On 12 Verses }
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE_THEY THAT MOURN,
-        FOR THEY SHALL BE COM -- FOR -- TED.
+        Blessed_are_they that mourn,
+        for they shall be com -- for -- ted.
       \break
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE THE MEEK,
-        FOR THEY SHALL IN -- HER -- IT THE EARTH.
+        Blessed_are the meek,
+        for they shall in -- her -- it the earth.
 
         \mark \markup \with-color #chant_red { On 10 Verses }
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE
+        Blessed_are
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        THEY_THAT_HUNGER_AND_THIRST
-        AFTER RIGHT -- EOUS -- NESS,
-        FOR THEY SHALL
+        they_that_hunger_and_thirst
+        after right -- eous -- ness,
+        for they shall
       \break
-        BE FILLED.
+        be filled.
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE THE
-        MER -- CI -- FUL,
-        FOR THEY SHALL OB -- TAIN MER -- CY.
+        Blessed_are the
+        mer -- ci -- ful,
+        for they shall ob -- tain mer -- cy.
       \break
 
         \mark \markup \with-color #chant_red { On 8 Verses }
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE THE PURE IN HEART,
-        FOR THEY SHALL SEE GOD.
+        Blessed_are the pure in heart,
+        for they shall see God.
 
-        BLESS -- ED ARE
+        Bless -- ed are
       \break
-        THE PEACE -- MAK -- ERS
-        FOR THEY
+        the peace -- mak -- ers
+        for they
           \once \override LyricText.self-alignment-X = #LEFT
-        SHALL_BE_CALLED THE CHILD -- REN OF GOD
+        shall_be_called the child -- ren of God
 
       \break
         \mark \markup \with-color #chant_red { On 6 Verses }
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE_THEY_WHICH_ARE_PERSECUTED FOR RIGHT -- EOUS -- NESS SAKE,
+        Blessed_are_they_which_are_persecuted for right -- eous -- ness sake,
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        FOR_THEIRS_IS THE KING -- DOM OF HEA -- VEN.
+        for_theirs_is the king -- dom of hea -- ven.
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BLESSED_ARE_YE_WHEN_MEN_SHALL
+        Blessed_are_ye_when_men_shall
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        REVILE_YOU AND PER -- SE -- CUTE YOU,
+        revile_you and per -- se -- cute you,
           \once \override LyricText.self-alignment-X = #LEFT
-        AND_SHALL_SAY_ALL_MANNER_OF_EVIL
+        and_shall_say_all_manner_of_evil
       \break
-        A -- GAINST YOU
-        FALSE -- LY FOR MY SAKE
+        a -- gainst you
+        false -- ly for My sake.
 
-        RE -- JOICE AND BE EX -- CEED -- ING -- LY GLAD,
+        Re -- joice and be ex -- ceed -- ing -- ly glad,
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        FOR_GREAT_IS_YOUR_REWARD IN HEA -- VEN.
+        for_great_is_your_reward in hea -- ven.
 
-        GLO --
+        Glo --
           \once \override LyricText.self-alignment-X = #LEFT
-        RY_TO_THE_FATHER_AND_TO
+        ry_to_the_Father_and_to
       \break
           \once \override LyricText.self-alignment-X = #LEFT
-        THE_SON_AND_TO_THE HOLY SPI -- RIT
+        the_Son_and_to_the Holy Spi -- rit;
 
           \once \override LyricText.self-alignment-X = #LEFT
-        BOTH_NOW_AND_EVER_AND_UNTO_AGES
+        Both_now_and_ever_and_unto_ages
         \break
-         OF A -- GES. A -- MEN.
+         of a -- ges. A -- men.
     }
 
     \new Staff <<
@@ -263,6 +257,14 @@
 
         d4 d d4 d2. d4 d d1 \bar "|"
         d4 d d d c2. c4 c4 c2. c2 \bar "||"
+
+        % Rejoice...
+        c4 c2 c4 c c d2 d4 d d1 \bar "|"
+        d4 d c1 c1 \bar "||"
+
+        c2 c4 c c d2. d2 \bar "|"
+
+        d4 d s2 c2. c4 s2 c4 c1 \bar "|."
       }
 
       \new Voice = "bass" \relative c {
@@ -270,6 +272,48 @@
         \voiceTwo
         \cadenzaOn
         \omit Staff.TimeSignature
+
+        f4 f4 d2. d4 f1 \bar "|"
+        f4 f d2 d4 d g2. g2 \bar "||"
+
+        d4 d g2. g2 \bar "|"
+        g4 g c,2 c4 c f2. f2 \bar "||"
+
+        % On 12 Verses
+        d4 d g1 \bar "|"
+        g4 c,2 c4 c f2. f4 f1 \bar "||"
+
+        d4 d g2. \bar "|"
+        g4 c,2 c4 c f2. f4 f f1 \bar "||"
+
+        % On 10 Verses
+        d4 d d g2. g4 g1 \bar "|"
+        g4 c,2 c4 c f1 \bar "||"
+
+        d4 d g2. g4 g1 \bar "|"
+        g4 c,2 c4 c c f2. f1 \bar "||"
+
+        % On 8 Verses
+        d4 d g2. g4 g1 \bar "|"
+        g4 c,2 c4 c f1 \bar "||"
+
+        d4 d d d g2. g4 g1 \bar "|"
+        g4 c,2 c4 c f2. f4 f f1 \bar "||"
+
+        % On 6 Verses
+        d4 d g2. g4 g g1 \bar "|"
+        g4 g c,2. c4 c f2. f1 \bar "||"
+
+        d4 d d g2. g4 g g1 \bar "|"
+        g4 g g g c,2. c4 c f2. f2 \bar "||"
+
+        % Rejoice...
+        f4 f2 f4 f f d2 d4 d d1 \bar "|"
+        d4 d f1 f1 \bar "||"
+
+        f2 f4 f f d2. d2 \bar "|"
+        d4 d s2 f2. f4 s2 f4 f1 \bar "|."
+
       }
     >>
 
