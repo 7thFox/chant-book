@@ -27,6 +27,17 @@
   }
 }
 
+\paper {
+  my_footer = \markup {
+    \fill-line {
+      \fontsize #-1 \italic "Rev. 2026-12-20"
+      ""
+    }
+  }
+  oddFooterMarkup  = #my_footer
+  evenFooterMarkup = #my_footer
+}
+
 \layout {
   ragged-last = ##f
 }
