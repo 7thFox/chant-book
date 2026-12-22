@@ -11,7 +11,6 @@
   my_footer = \markup {
     \fill-line {
       \fontsize #-1 \italic "Rev. 2026-12-22"
-      "DRAFT"
       ""
     }
   }
@@ -136,134 +135,106 @@
   >>
 }
 
-% \pageBreak
+\pageBreak
 
-% \markup \fill-line {
-%   \null
-%   \center-column {
-%     \fontsize #4 \bold "Resurrectional Kontakion"
-%     "Tone 6"
-%   }
-%   \right-column {
-%     \fontsize #8 \bold "F6"
-%   }
-% }
+\markup \fill-line {
+  \null
+  \center-column {
+    \fontsize #4 \bold "Resurrectional Kontakion"
+    "Tone 6"
+  }
+  \right-column {
+    \fontsize #8 \bold "F26"
+  }
+}
 
-% \score {
-%   \layout { ragged-last = ##f }
-%   <<
-%     \new Staff <<
-%       \new Voice = "soprano" \relative c''
-%       {
-%         \key f \major
-%         \voiceOne
-%         \cadenzaOn
-%         \omit Staff.TimeSignature
-%         \omit Rest
+\score {
+  \layout { ragged-last = ##f }
+  <<
+    \new Staff <<
+      \new Voice = "soprano" \relative c''
+      {
+        \key f \major
+        \voiceOne
+        \cadenzaOn
+        \omit Staff.TimeSignature
+        % \omit Rest
 
-%         a4 a4 bes4 c2 c2 bes2 \bar "|"
-%         g4 a bes bes bes a bes2 (a2) g2 \bar "||"
+        a4 a4 a4 bes4 c2 c4 c4 bes2 \bar "|"
+        g4 g4 a4 bes4 bes4 r2 a4 r2 bes2 a2 r2 g2 \bar "||"
 
-%         a4 r2 a4 bes4 r2 c2 c4 c4 bes2 \bar "|"
-%         g4 (a) bes r2 bes4 bes a r2 bes2 (a2) g2 \bar "||"
+        a4 a4 r2 bes4 r2 c2 c2 r2 bes2 \bar "|"
+        g4 g4 a bes bes a bes2 a2 g1 \bar "|."
 
-%         a4 a4 a4 bes4 c2 c4 c4 bes2 \bar "|"
-%         g4 a bes bes bes a bes2 a2 g2 \bar "||"
+      }
+      \new Voice = "alto" \relative c'
+      {
+        \voiceTwo
+        \cadenzaOn
+        \omit Rest
 
-%         a2 a4 bes4 c2 c4 c4 c4 bes2 \bar "|"
-%         g2 g4 (a4) bes4 (a4 bes2) a4 a4 g1 \bar "|."
+        f4 f4 f4 g4 a2 a4 a4 g2 \bar "|"
+        e4 e f4 g4 g4 r2 f4 r2 g2 f2 r2 e2 \bar "||"
 
-%       }
-%       \new Voice = "alto" \relative c'
-%       {
-%         \voiceTwo
-%         \cadenzaOn
-%         \omit Rest
+        f4 f4 r2 g4 r2 a2 a2 r2 g2 \bar "|"
+        e4 e f4 g4 g4 f4 g2 f2 e1 \bar "|."
+      }
+    >>
 
-%         f4 f4 g4 a2 a2 g2 \bar "|"
-%         e4 f4 g4 g4 g4 f4 g2 (f2) e2 \bar "||"
+    \new Lyrics \lyricsto "soprano" {
 
-%         f4 r2 f4 g4 r2 a2 a4 a4 g2 \bar "|"
-%         e4 f4 g4 r2 g4 g4 f4 r2 g2 (f2) e2 \bar "||"
+        When Christ God, the Giv -- er of Life,
+        raised all the
+          \once \override LyricText.self-alignment-X = #LEFT
+        dead_from_the_valleys_of_misery
+      \break
+        with His might -- y hand,
 
-%         f4 f4 f4 g4 a2 a4 a4 g2 \bar "|"
-%         e4 f4 g4 g4 g4 f4 g2 f2 e2 \bar "||"
+          \once \override LyricText.self-alignment-X = #LEFT
+        He_bestowed_resurrection on the hu -- man race.
+      \break
+        He is the
+          \once \override LyricText.self-alignment-X = #LEFT
+        Savior_of_all,_the_Resurrection,_the_Life, and the God of all.
+    }
 
-%         f2 f4 g4 a2 a4 a a g2 \bar "|"
-%         e2 e4 (f4) g4 (f4 g2) f4 f4 e1 \bar "|."
-%       }
-%     >>
+    \new Staff <<
 
-%     \new Lyrics \lyricsto "soprano" {
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         The_angelic_powers_were in Thy sep -- ul -- chre,
-%         And the guards be -- came as dead men,
+      \new Voice = "tenor" \relative c'
+      {
+        \key f \major
+        \cadenzaOn
+        \voiceOne
+        % \clef "treble_8"
+        \clef bass
+        \omit Staff.TimeSignature
+        \omit Rest
 
-%       \break
-%         And Ma -- ry stood by the grave,
-%         Seek -- ing Thy most pure bod -- y,
+        c4 s4 s4 c4 c2 c4 d4 d2 \bar "|"
+        c4 s4 s4 s4 c4 r2 c4 r2 c2 c2 r2 c2 \bar "||"
 
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         Thou_hast_captured
-%       \break
-%           \once \override LyricText.self-alignment-X = #LEFT
-%         hell_without be -- ing tempt -- ed by it:
-%         Thou didst meet the Vir -- gin, grant -- ing life.
+        c4 c4 r2 c4 r2 c2 d2 r2 d2 \bar "|"
+        c4 s4 s4 s4 c4 c4 c2 c2 c1 \bar "|."
+      }
 
-%       \break
-%         Thou that hast ris -- en from the dead,
-%         O Lord, Glo -- ry to Thee.
-%     }
+      \new Voice = "bass" \relative c
+      {
+        \key f \major
+        \voiceTwo
+        \cadenzaOn
+        \omit Staff.TimeSignature
+        \omit Rest
 
-%     \new Staff <<
+        f4 s4 s4 f4 f2 f4 d4 g2 \bar "|"
+        c,4 s4 s4 s4 c4 r2 f4 r2 e2 f2 r2 c2 \bar "||"
 
-%       \new Voice = "tenor" \relative c'
-%       {
-%         \key f \major
-%         \cadenzaOn
-%         \voiceOne
-%         % \clef "treble_8"
-%         \clef bass
-%         \omit Staff.TimeSignature
-%         \omit Rest
+        f4 f4 r2 f4 r2 f2 d2 r2 g2 \bar "|"
+        c,4 s4 s4 s4 c4 f4 e2 f2 c1 \bar "|."
+      }
+    >>
 
-%         c4 c4 c4 c2 c4 (d4) d2 \bar "|"
-%         c4 s4 s4 s4 c4 c4 c1 c2 \bar "||"
-
-%         c4 r2 c4 c4 r2 c2 c4 d4 d2 \bar "|"
-%         c2 c4 r2 c4 c4 c4 r2 c1 c2 \bar "||"
-
-%         c4 c4 c4 c4 c2 c4 d4 d2 \bar "|"
-%         c4 s4 s4 s4 c4 c4 c2 c2 c2 \bar "||"
-
-%         c2 c4 c4 c2 c4 c4 d4 d2 \bar "|"
-%         c2 c2 c1 c4 c4 c1 \bar "|."
-%       }
-
-%       \new Voice = "bass" \relative c
-%       {
-%         \key f \major
-%         \voiceTwo
-%         \cadenzaOn
-%         \omit Staff.TimeSignature
-%         \omit Rest
-
-%         f4 f4 f4 f2 f4 (d4) g2 \bar "|"
-%         c,4 s4 s4 s4 c4 f4 e2 (f2) c2 \bar "||"
-
-%         f4 r2 f4 f4 r2 f2 f4 d4 g2 \bar "|"
-%         c,2 c4 r2 c4 c4 f4 r2 e2 (f) c2 \bar "||"
-
-%         f4 f4 f4 f4 f2 f4 d4 g2 \bar "|"
-%         c,4 s4 s4 s4 c4 f4 e2 f2 c2 \bar "||"
-
-%         f2 f4 f4 f2 f4 f4 d4 g2 \bar "|"
-%         c,2 c2 c4 (f4 e2) f4 f4 c1 \bar "|."
-%       }
-%     >>
-
-%   >>
-% }
+  >>
+}
 
 \paper {
   systems-per-page = 6
