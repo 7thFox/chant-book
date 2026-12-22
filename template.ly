@@ -89,12 +89,14 @@
         \voiceOne
         \cadenzaOn
         \omit Staff.TimeSignature
+        \omit Rest
 
       }
       \new Voice = "alto" \relative c'
       {
         \voiceTwo
         \cadenzaOn
+        \omit Rest
 
       }
     >>
@@ -113,6 +115,7 @@
         % \clef "treble_8"
         \clef bass
         \omit Staff.TimeSignature
+        \omit Rest
 
       }
 
@@ -120,7 +123,7 @@
       {
         \voiceTwo
         \cadenzaOn
-        \omit Staff.TimeSignature
+        \omit Rest
 
       }
     >>
