@@ -54,6 +54,7 @@
         \omit Staff.TimeSignature
 
         g2 g \bar ".|:"
+        \mark \markup { \musicglyph "scripts.segno" }
         g4 (a b) g fis1 \allowBreak
         fis4 (g a) fis g2 g \allowBreak
         a4 (b) c a b2 a4 g a2 g4 fis g1 \bar ":|."
@@ -64,7 +65,7 @@
         fis4 fis g2 g4 g g2 \bar "|"
 
         a4 (b) c a b2 a4 g a2 g4 fis g1 \bar "|."
-        \textEndMark "D.C. al Fine"
+        \textEndMark "D.S. al Fine"
 
 
       }
