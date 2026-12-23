@@ -31,7 +31,6 @@
   my_footer = \markup {
     \fill-line {
       \fontsize #-1 \italic "Rev. 2026-12-22"
-      "DRAFT"
       ""
     }
   }
@@ -43,12 +42,12 @@
   ragged-last = ##f
   \context {
     \Score
-    \override NonMusicalPaperColumn.line-break-permission = ##f
+    % \override NonMusicalPaperColumn.line-break-permission = ##f
   }
 }
-% \paper {
-%   systems-per-page = 6
-% }
+\paper {
+  systems-per-page = 6
+}
 
 \score {
   <<
@@ -61,33 +60,25 @@
         \time 3/4
 
         \mark \default
+        \bar ".|:"
         a2. g2. f4 (g a bes) bes a4 g2.
         bes2 bes4 a2 a4 bes2 bes4 a2.
         g2 g4 f4 (g) a
-        \break
         g4 (f) e f2. \bar "||"
 
         a2. g4 g g f g a bes2 a4 g2. bes2 bes4 a2 a4
-        \break
         bes4 bes bes a2. g2 g4 f (g) a g f e f2. \bar "||"
 
         a2. g2. f4 (g a)
-        \break
-        bes2 a4 g2. bes2 bes4 a2. bes2 bes4 a2. g2 g4 f (g) a g (f) e f2. \bar "|."
+        bes2 a4 g2. bes2 bes4 a2. bes2 bes4 a2. g2 g4 f (g) a g (f) e f2. \bar ":|."
 
-        \pageBreak
         \mark \default
-
         a2. a2. \bar "||"
         a4 a a g2 g4 f (g) a bes2 a4 g2. bes2 bes4 a2 a4
-        \break
 
         bes2 bes4 a a a g2. f4 (g) a bes (a) g a \breathe
         a4 a g2 g4
-        \break
         f4 (g) a bes2 (a4) g2. bes2 bes4 a2 g4 f2 g4 f2 (e4) f2. \bar "|."
-
-
       }
       \new Voice = "alto" \relative c'
       {
