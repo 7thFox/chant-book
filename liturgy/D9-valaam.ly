@@ -104,9 +104,34 @@
       \new Voice = "alto" \relative c' {
         \voiceTwo
         \cadenzaOn
+        \omit Rest
 
-        % d'4 d d d d2 d4 s1
-        % d4 d c c c c c c1 ~ c (d4) s1
+        d'4 d d d r4 d2 r4 d4 r4 s1
+        r4 d4 r4 d r4 c c r4 c c r4
+        c r4 c1 ~ c (d4) s1
+
+        r4 d4 d d r4 d r4 d2 s1
+        d2 r4 c r4 c r4 c r4 c c r4 c r4 c1 ~ c (d4) s1
+
+        % On 12 Verses
+        d4 d r4 d r4 d r4 d4 r4 s1
+        r4 d2 r4 c r4 c r4 c r4 c1 (c4) c2. (d4) s1
+
+        d4 d r4 d2 r4 d r4 s1
+        r4 d2 r4 c r4 c r4 c c c r4 c r4 c1 ~ c (s1)
+
+        % On 10 Verses
+        d4 d d d r4 d4 d s1
+        r4 d2 r4 c
+        c r4 c r4 c1 ~ c (s1)
+
+        % d4 d d d d2 s1
+        % d2 c c c c c c c1 ~ c (d4) s1
+
+        % On 10 Verses
+        % On 8 Verses
+        % On 6 Verses
+        % Rejoice...
 
       }
     >>
@@ -180,32 +205,42 @@
         and un -- to a -- ges of a -- ges. A -- men.
     }
 
-    % \transpose d g,
-    % \new Staff <<
+    \transpose d g,
+    \new Staff <<
+      \new Voice = "tenor" \relative c' {
+        \key c \major
+        \cadenzaOn
+        \voiceOne
+        % \clef bass
+        \clef "treble_8"
+        \omit Staff.TimeSignature
 
-    %   \new Voice = "tenor" \relative c' {
-    %     \key c \major
-    %     \cadenzaOn
-    %     \voiceOne
-    %     % \clef bass
-    %     \clef "treble_8"
-    %     \omit Staff.TimeSignature
+        % d'4 a4 a a a2 a4 d1
+        % d4 a4 g4 g g g g g1 ~ g (d'4) d1
 
-    %     d'4 a4 a a a2 a4 d1
-    %     d4 a4 g4 g g g g g1 ~ g (d'4) d1
-    %   }
+        % On 12 Verses
+        % On 10 Verses
+        % On 8 Verses
+        % On 6 Verses
+        % Rejoice...
+      }
 
-    %   \new Voice = "bass" \relative c {
-    %     \key f \major
-    %     \voiceTwo
-    %     \cadenzaOn
-    %     \omit Staff.TimeSignature
+      \new Voice = "bass" \relative c {
+        \key f \major
+        \voiceTwo
+        \cadenzaOn
+        \omit Staff.TimeSignature
 
-    %     d'4 d d d d2 d4 d1
-    %     d4 d c c c c c c1 ~ c (d4) d1
+        % d'4 d d d d2 d4 d1
+        % d4 d c c c c c c1 ~ c (d4) d1
 
-    %   }
-    % >>
+        % On 12 Verses
+        % On 10 Verses
+        % On 8 Verses
+        % On 6 Verses
+        % Rejoice...
+      }
+    >>
 
   >>
 }
